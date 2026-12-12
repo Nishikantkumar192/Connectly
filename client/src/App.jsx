@@ -10,7 +10,7 @@ function App() {
       {/* <Home/> */}
       <Routes>
         <Route exact path="/Sign-in" element={<Auth/>}/>
-        <Route exact path="/about" element={<Post/>}/>
+        <Route exact path="/create-post" element={<Post/>}/>
       </Routes>
     </Router>
   )

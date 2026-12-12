@@ -7,7 +7,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", to: "/home-page" },
-    { name: "About", to: "/about" },
+    { name: "Create-post", to: "/create-post" },
     { name: "Services", to: "/services" },
     { name: "Contact", to: "/contact" },
     {name: "Sign-in", to:"/Sign-in"},
